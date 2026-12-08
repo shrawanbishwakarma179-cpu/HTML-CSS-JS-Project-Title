@@ -39,6 +39,4 @@ Use these preconfigured accounts to explore the app:
 
 Newly registered accounts remain pending until an admin approves them. To test buyer/seller chat, open the project in two browser tabs and sign in to a different account in each.
 
-## Data and security notes
 
-Marketplace data is stored locally in the browser and is not shared between devices. This is a front-end demonstration project, not a production marketplace: it has no server, payment processing, or secure server-side authentication. The demo credentials are included for testing only; do not use real or sensitive passwords.
