@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Thrift-Shop – buy and sell second-hand things</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="lay-home">
+    <header id="top">
+      <div class="logo">Thrift-Shop.</div>
+      <nav aria-label="Pages">
+        <button id="home-link" data-view="browse" aria-current="true">Home</button>
+        <button id="explore-link" data-view="explore">Explore</button>
+        <button id="sell-link" data-view="sell">Sell</button>
+        <span id="role-links"></span>
+      </nav>
+      <div class="who" id="auth-links">
+        <button class="auth-link" data-act="auth" data-id="login">Log in</button>
+        <button class="auth-link" data-act="auth" data-id="reg">Sign up</button>
+      </div>
+      <div class="who signed-in" id="user-links" hidden>
+        <span id="user-name"></span>
+        <button class="btn ghost sm" data-act="logout">Log out</button>
+      </div>
+      <div class="hsearch" id="search-bar">
+        <span aria-hidden="true">🔍</span>
+        <input
+          id="q"
+          type="search"
+          placeholder="Search second-hand items…"
+          aria-label="Search items"
+        />
+      </div>
+    </header>
+
+    <main id="app">
+      <section id="home-view">
+        <section class="hero" id="hero">
+          <h1>Give old things<br /><span>a new story.</span></h1>
+          <p class="meta">Buy pre-loved items. Sell what you no longer need.</p>
+          <div class="bar">
+            <button class="btn" data-act="all">Explore Items</button>
+            <button class="btn ghost" data-act="sellgo">Start Selling</button>
+          </div>
+        </section>
+
+        <h2 class="sec">Browse Categories</h2>
+        <div class="cats" id="categories"></div>
+
+        <div class="sech">
+          <h2 class="sec" id="results-title">Recently Listed</h2>
+          <button class="lnk" id="view-all" data-act="all" hidden>
+            View all →
+          </button>
+        </div>
+        <div class="grid bg" id="item-grid"></div>
+        <div class="empty" id="empty-results" hidden>
+          No items match. Try another word or category.
+        </div>
+        <div id="related-items"></div>
+      </section>
+
+      <div id="dynamic-view" hidden></div>
+    </main>
+
+    <footer id="foot">
+      <strong>Thrift-Shop</strong>
+      <p>Buy better. Thrift more. Waste less.</p>
+      <p class="copyright">© Thrift-Shop <span id="year">2026</span></p>
+    </footer>
+
+    <dialog id="dlg"></dialog>
+    <div id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
