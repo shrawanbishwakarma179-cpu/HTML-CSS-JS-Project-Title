@@ -474,13 +474,12 @@ function browseHome() {
   const visibleItems = isSearching ? results : results.slice(0, 4);
 
   $("#hero").hidden = !!isSearching;
-  $("#categories").innerHTML = Object.keys(CATEGORIES)
-    .map((category) => `
-      <button class="cat" data-act="cat" data-id="${category}" aria-pressed="${selectedCategories.includes(category)}">
-        <span>${CATEGORIES[category]}</span>${category}
-      </button>
-    `)
-    .join("");
+  document.querySelectorAll("#categories .cat").forEach((categoryButton) => {
+    categoryButton.setAttribute(
+      "aria-pressed",
+      selectedCategories.includes(categoryButton.dataset.id),
+    );
+  });
   $("#results-title").textContent = isSearching ? "Results" : "Recently Listed";
   $("#view-all").hidden = isSearching || results.length <= 6;
   $("#item-grid").innerHTML = visibleItems.map(bigCard).join("");

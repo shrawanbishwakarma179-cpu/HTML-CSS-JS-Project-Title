@@ -50,7 +50,26 @@
         </section>
 
         <h2 class="sec">Browse Categories</h2>
-        <div class="cats" id="categories"></div>
+        <div class="cats" id="categories">
+          <button class="cat" data-act="cat" data-id="Clothing" aria-pressed="false">
+            <span>👕</span>Clothing
+          </button>
+          <button class="cat" data-act="cat" data-id="Accessories" aria-pressed="false">
+            <span>👜</span>Accessories
+          </button>
+          <button class="cat" data-act="cat" data-id="Electronics" aria-pressed="false">
+            <span>🏢</span>Electronics
+          </button>
+          <button class="cat" data-act="cat" data-id="Furniture" aria-pressed="false">
+            <span>🪑</span>Furniture
+          </button>
+          <button class="cat" data-act="cat" data-id="Books" aria-pressed="false">
+            <span>📚</span>Books
+          </button>
+          <button class="cat" data-act="cat" data-id="Musical Instruments" aria-pressed="false">
+            <span>🎸</span>Musical Instruments
+          </button>
+        </div>
 
         <div class="sech">
           <h2 class="sec" id="results-title">Recently Listed</h2>
@@ -58,7 +77,40 @@
             View all →
           </button>
         </div>
-        <div class="grid bg" id="item-grid"></div>
+        <div class="grid bg" id="item-grid">
+          <button class="card" data-act="open" data-id="1">
+            <div class="pic"><img src="image/bag.jpeg" alt="Canvas Backpack" /></div>
+            <div class="in">
+              <h3>Canvas Backpack</h3>
+              <div class="price">Rs. 1,500</div>
+              <div class="meta">Good condition</div>
+            </div>
+          </button>
+          <button class="card" data-act="open" data-id="2">
+            <div class="pic"><img src="image/keyboard%20with%20mouse.jpeg" alt="Keyboard and Mouse Set" /></div>
+            <div class="in">
+              <h3>Keyboard and Mouse Set</h3>
+              <div class="price">Rs. 3,000</div>
+              <div class="meta">Good condition</div>
+            </div>
+          </button>
+          <button class="card" data-act="open" data-id="3">
+            <div class="pic"><img src="image/guitar.jpeg" alt="Acoustic Guitar" /></div>
+            <div class="in">
+              <h3>Acoustic Guitar</h3>
+              <div class="price">Rs. 5,500</div>
+              <div class="meta">Good condition</div>
+            </div>
+          </button>
+          <button class="card" data-act="open" data-id="4">
+            <div class="pic"><img src="image/wireless%20mouse.jpeg" alt="Wireless Mouse" /></div>
+            <div class="in">
+              <h3>Wireless Mouse</h3>
+              <div class="price">Rs. 1,200</div>
+              <div class="meta">Like new condition</div>
+            </div>
+          </button>
+        </div>
         <div class="empty" id="empty-results" hidden>
           No items match. Try another word or category.
         </div>
